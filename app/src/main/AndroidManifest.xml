@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartExpenseTracker">
+
+        <!-- Splash Transition Screen (App Entry / Launcher) -->
+        <activity
+            android:name="com.example.ui.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Login Activity (Sign-up, session creation check) -->
+        <activity
+            android:name="com.example.ui.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartExpenseTracker" />
+
+        <!-- Main Coordinator (Dashboard, History, Budgets, Charts) -->
+        <activity
+            android:name="com.example.ui.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartExpenseTracker"/>
+
+        <!-- Notifications & Smart Inbox Activity -->
+        <activity
+            android:name="com.example.ui.NotificationsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartExpenseTracker" />
+
+        <!-- Settings Activity -->
+        <activity
+            android:name="com.example.ui.SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartExpenseTracker" />
+
+        <!-- Floating Quick Add Dialog Activity -->
+        <activity
+            android:name="com.example.ui.QuickAddActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.QuickAddDialog" />
+
+        <!-- Home Screen Quick Add Widget Receiver -->
+        <receiver
+            android:name="com.example.ui.QuickAddWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/quick_add_widget_info" />
+        </receiver>
+
+    </application>
+
+</manifest>

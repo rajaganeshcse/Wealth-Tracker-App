@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_gradient"
+    android:padding="24dp">
+
+    <!-- Center Content Group -->
+    <LinearLayout
+        android:id="@+id/lay_splash_center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_centerInParent="true">
+
+        <!-- Outer Glowing Container for Logo -->
+        <FrameLayout
+            android:id="@+id/container_logo"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bg_circle_icon"
+            android:backgroundTint="#26FFFFFF"
+            android:padding="8dp">
+
+            <!-- Inner Dark Green Card for contrast -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_circle_icon"
+                android:backgroundTint="@color/primary_dark"
+                android:elevation="4dp"
+                android:padding="12dp">
+
+                <ImageView
+                    android:id="@+id/img_splash_logo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_launcher_foreground"
+                    android:contentDescription="App Logo" />
+            </FrameLayout>
+        </FrameLayout>
+
+        <!-- Display Heading -->
+        <TextView
+            android:id="@+id/tv_splash_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Smart Expense Hub"
+            android:textColor="@color/white"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.01" />
+
+        <!-- Subtitle Pair -->
+        <TextView
+            android:id="@+id/tv_splash_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Secure budget tracking &amp; home screen control"
+            android:textColor="#B3FFFFFF"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+    <!-- Bottom Footnotes Group -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp">
+
+        <!-- Subtle Activity Indicator -->
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/splash_progress"
+            android:layout_width="140dp"
+            android:layout_height="3dp"
+            android:layout_marginBottom="16dp"
+            android:indeterminate="true"
+            app:trackColor="#33FFFFFF"
+            app:indicatorColor="@color/white"
+            app:trackCornerRadius="2dp"/>
+
+        <TextView
+            android:id="@+id/tv_splash_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Connecting Offline Database..."
+            android:textColor="#80FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Secure local storage v1.2"
+            android:textColor="#4DFFFFFF"
+            android:textSize="10sp"/>
+    </LinearLayout>
+
+</RelativeLayout>

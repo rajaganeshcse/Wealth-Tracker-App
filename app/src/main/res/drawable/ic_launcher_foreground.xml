@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Translucent Background Glow Ring -->
+    <path
+        android:pathData="M 54,24 A 30,30 0 1,1 53.9,24 Z"
+        android:strokeColor="#1EFFFFFF"
+        android:strokeWidth="4"
+        android:fillColor="#09FFFFFF" />
+
+    <!-- Financial Growth Column 1 (Left) -->
+    <path
+        android:fillColor="#FFB81C"
+        android:pathData="M 32,74 L 32,59 A 5,5 0 0 1 42,59 L 42,74 Z" />
+
+    <!-- Financial Growth Column 2 (Center) -->
+    <path
+        android:fillColor="#FFB81C"
+        android:pathData="M 47,74 L 47,47 A 5,5 0 0 1 57,47 L 57,74 Z" />
+
+    <!-- Financial Growth Column 3 (Right) -->
+    <path
+        android:fillColor="#FFB81C"
+        android:pathData="M 62,74 L 62,35 A 5,5 0 0 1 72,35 L 72,74 Z" />
+
+    <!-- High-Contrast Bold White Dollar Sign Layer -->
+    <group
+        android:name="dollar_sign_group"
+        android:translateX="30.5"
+        android:translateY="30.5"
+        android:scaleX="1.8"
+        android:scaleY="1.8">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M11.8,10.9c-2.27,-0.59 -3,-1.2 -3,-2.15 0,-1.09 1.01,-1.85 2.7,-1.85 1.78,0 2.44,0.85 2.5,2.1h2.21c-0.07,-1.72 -1.12,-3.3 -3.21,-3.81V3h-3v2.16C8.06,5.58 6.5,6.84 6.5,8.77c0,2.31 1.91,3.46 4.7,4.13 2.5,0.6 3,1.48 3,2.41 0,1.21 -1.04,2.01 -3,2.01 -1.96,0 -2.72,-1 -2.8,-2.2H6.19c0.1,1.96 1.62,3.28 3.6,3.76V21h3v-2.14c1.94,-0.42 3.5,-1.62 3.5,-3.64 0,-2.76 -2.2,-3.73 -5,-4.32z" />
+    </group>
+
+</vector>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Standard Colors -->
+    <color name="primary">#107C41</color> <!-- Safe Green Finance -->
+    <color name="primary_light">#E2F3E9</color>
+    <color name="primary_dark">#0B592D</color>
+    
+    <color name="secondary">#0078D4</color> <!-- Executive Blue -->
+    <color name="secondary_light">#E1F0FA</color>
+    
+    <!-- Status Colors -->
+    <color name="income">#22C55E</color> <!-- Tailwind Emerald -->
+    <color name="expense">#EF4444</color> <!-- Tailwind Red -->
+    <color name="budget_warning">#F59E0B</color> <!-- Amber warning -->
+    
+    <color name="income_light">#DCFCE7</color>
+    <color name="expense_light">#FEE2E2</color>
+    
+    <!-- General Colors -->
+    <color name="black">#111827</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_light">#F3F4F6</color>
+    <color name="gray_medium">#9CA3AF</color>
+    <color name="gray_dark">#374151</color>
+    <color name="divider">#E5E7EB</color>
+
+    <!-- Category Accent Colors -->
+    <color name="cat_salary">#10B981</color>
+    <color name="cat_food">#F59E0B</color>
+    <color name="cat_rent">#3B82F6</color>
+    <color name="cat_entertainment">#EC4899</color>
+    <color name="cat_utilities">#8B5CF6</color>
+    <color name="cat_other">#6B7280</color>
+</resources>
